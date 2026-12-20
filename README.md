@@ -5,7 +5,7 @@
 -->
 
 <p align="center">
-  <a href="https://jlhm1998.github.io/en/"><img src="banner.png" alt="José Luis Huanuqueño Murillo · Drone imagery · Surveying · Precision agriculture" width="100%"></a>
+  <a href="https://jlhm1998.github.io/en/"><img src="assets/banner.png" alt="José Luis Huanuqueño Murillo · Drone imagery · Surveying · Precision agriculture" width="100%"></a>
 </p>
 
 <p align="center">
