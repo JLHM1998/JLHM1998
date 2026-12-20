@@ -8,16 +8,6 @@
   <a href="https://jlhm1998.github.io/en/"><img src="assets/banner.png" alt="José Luis Huanuqueño Murillo · Drone imagery · Surveying · Precision agriculture" width="100%"></a>
 </p>
 
-<p align="center">
-  <a href="https://jlhm1998.github.io/en/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/logo-light.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/logo.svg">
-      <img src="assets/logo.svg" alt="Logo of José Luis Huanuqueño Murillo" width="84" height="84">
-    </picture>
-  </a>
-</p>
-
 <h1 align="center">José&nbsp;Luis&nbsp;Huanuqueño&nbsp;Murillo</h1>
 
 <p align="center">
